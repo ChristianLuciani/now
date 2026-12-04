@@ -1,20 +1,20 @@
 {
   "schema": "now/v1",
-  "asOf": "2026-11-28T01:57:53Z",
+  "asOf": "2026-12-04T07:54:32Z",
   "items": [
     {
       "kind": "pr",
-      "title": "Create FUNDING.yml",
-      "url": "https://github.com/ChristianLuciani/accounting-esperanto/pull/130",
-      "date": "2026-11-27",
-      "source": "github:ChristianLuciani/accounting-esperanto"
+      "title": "feat(schema): credentials[].verifyMode — the strength of the verification pointer (D32, #556)",
+      "url": "https://github.com/ChristianLuciani/profile-as-code/pull/557",
+      "date": "2026-12-04",
+      "source": "github:ChristianLuciani/profile-as-code"
     },
     {
       "kind": "pr",
-      "title": "Potential fix for code scanning alert no. 1: Incomplete multi-character sanitization",
-      "url": "https://github.com/ChristianLuciani/brand-kit-christianluciani/pull/27",
-      "date": "2026-11-27",
-      "source": "github:ChristianLuciani/brand-kit-christianluciani"
+      "title": "docs(state-claims): cite the runtime figures instead of typing them — M1/M2/M4, 9 renderers, M10/M11 (#535)",
+      "url": "https://github.com/ChristianLuciani/profile-as-code/pull/558",
+      "date": "2026-12-04",
+      "source": "github:ChristianLuciani/profile-as-code"
     },
     {
       "kind": "release",
