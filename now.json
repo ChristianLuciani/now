@@ -1,20 +1,20 @@
 {
   "schema": "now/v1",
-  "asOf": "2026-12-09T02:36:19Z",
+  "asOf": "2026-12-16T08:03:35Z",
   "items": [
+    {
+      "kind": "pr",
+      "title": "feat(profile): banner de marca clierp con lockup claro/oscuro",
+      "url": "https://github.com/clierp/.github/pull/1",
+      "date": "2026-12-16",
+      "source": "github:clierp/.github"
+    },
     {
       "kind": "pr",
       "title": "docs(spec): D33 — messaging channels enter as publishable surfaces, not a flag (#571)",
       "url": "https://github.com/ChristianLuciani/profile-as-code/pull/585",
       "date": "2026-12-08",
       "source": "github:ChristianLuciani/profile-as-code"
-    },
-    {
-      "kind": "pr",
-      "title": "chore(branch): sync features with main after ADR-019",
-      "url": "https://github.com/ChristianLuciani/accounting-esperanto/pull/132",
-      "date": "2026-12-07",
-      "source": "github:ChristianLuciani/accounting-esperanto"
     },
     {
       "kind": "release",
