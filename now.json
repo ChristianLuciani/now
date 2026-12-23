@@ -1,20 +1,20 @@
 {
   "schema": "now/v1",
-  "asOf": "2026-12-18T18:06:12Z",
+  "asOf": "2026-12-23T14:53:08Z",
   "items": [
     {
       "kind": "pr",
-      "title": "docs(contract): role mailboxes — the why and the price, wired from the roadmap (#591)",
-      "url": "https://github.com/ChristianLuciani/profile-as-code/pull/592",
-      "date": "2026-12-18",
+      "title": "feat(gate): gate the version claims on live documentation — the README hole (#594)",
+      "url": "https://github.com/ChristianLuciani/profile-as-code/pull/595",
+      "date": "2026-12-23",
       "source": "github:ChristianLuciani/profile-as-code"
     },
     {
       "kind": "pr",
-      "title": "feat(profile): banner de marca clierp con lockup claro/oscuro",
-      "url": "https://github.com/clierp/.github/pull/1",
-      "date": "2026-12-16",
-      "source": "github:clierp/.github"
+      "title": "feat(cli): pasco contract — the contract on screen, offline (#568)",
+      "url": "https://github.com/ChristianLuciani/profile-as-code/pull/599",
+      "date": "2026-12-23",
+      "source": "github:ChristianLuciani/profile-as-code"
     },
     {
       "kind": "release",
