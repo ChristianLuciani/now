@@ -1,11 +1,11 @@
 {
   "schema": "now/v1",
-  "asOf": "2026-12-23T14:53:08Z",
+  "asOf": "2026-12-23T20:39:38Z",
   "items": [
     {
       "kind": "pr",
-      "title": "feat(gate): gate the version claims on live documentation — the README hole (#594)",
-      "url": "https://github.com/ChristianLuciani/profile-as-code/pull/595",
+      "title": "feat(gate): the CLI command set runs on every PR, and in both directions (#596)",
+      "url": "https://github.com/ChristianLuciani/profile-as-code/pull/597",
       "date": "2026-12-23",
       "source": "github:ChristianLuciani/profile-as-code"
     },
